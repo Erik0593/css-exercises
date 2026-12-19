@@ -18,9 +18,47 @@ button {
   background: #eee;
 }
 
+a{
+  text-decoration: none;
+  color: #333;
+}
+
+ul{
+  display: flex;
+  list-style: none;
+  gap: 16px
+}
+
 input {
   border: 1px solid #ddd;
   border-radius: 16px;
   padding: 8px 24px;
   width: 400px;
+}
+
+.header,.footer{
+  display: flex;
+  justify-content: space-between;
+  padding:16px;
+}
+
+.left-links,.right-links{
+  display: flex;
+  flex-direction:row;
+}
+
+
+.content{
+  display:flex;
+  align-items:center;
+  padding: 24px;
+  flex-direction:column;
+  .buttons{
+    margin-top: 24px;
+  }
+}
+
+
+.footer{
+  background-color:#eee;
 }
